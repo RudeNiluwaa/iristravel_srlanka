@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ocean: #1E3A8A;
+  --gold: #F59E0B;
+  --emerald: #10B981;
+  --soft: #FEFEFE;
+  --charcoal: #1F2937;
+  --accent: #8B5CF6;
+  --coral: #F97316;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+.ripple-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-span {
+  position: absolute;
+  border-radius: 9999px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.shimmer-button {
+  background: linear-gradient(90deg, #F59E0B 0%, #F97316 50%, #8B5CF6 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
